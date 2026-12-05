@@ -38,14 +38,6 @@
   --color-warning-foreground: oklch(0.48 0.09 75);
   --color-warning-background: oklch(0.96 0.03 75);
   --color-warning-subtel: oklch(0.91 0.065 75);
-
-  --nell-logo-orange: oklch(0.676 0.217 38.802);
-  --nell-logo-brown: oklch(0.65 0.151 60.26);
-  --nell-logo-beige: oklch(0.793 0.088 71.597);
-
-  --nell-decoration-green: oklch(0.55 0.15 145);
-  --nell-decoration-cyan: oklch(0.55 0.12 195);
-  --nell-decoration-orange: oklch(0.65 0.18 40);
 }
 
 .dark {
